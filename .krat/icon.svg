@@ -1,16 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824">
   <defs>
-    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="-180" y1="-180" x2="180" y2="180">
-      <stop offset="0" stop-color="#36b9ff"/><stop offset="1" stop-color="#6d45ff"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262B52"/>
+      <stop offset="1" stop-color="#0F1126"/>
     </linearGradient>
-    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="-195" y1="0" x2="195" y2="0"><stop offset="0" stop-color="#36b9ff"/><stop offset="1" stop-color="#6d45ff"/></linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="#03030f"/>
-  <g transform="translate(32 32) scale(.125)" fill="none" stroke="url(#g)" stroke-linecap="round">
-    <rect x="-138" y="-138" width="276" height="276" rx="36" transform="rotate(45)" stroke="url(#d)" stroke-width="20"/>
-    <path d="M0-68V60M15.4-74.3 74.6-13.7" stroke-width="13"/>
-    <circle cx="0" cy="-90" r="22" stroke-width="15"/>
-    <circle cx="0" cy="82" r="22" stroke-width="15"/>
-    <circle cx="90" cy="2" r="22" stroke-width="15"/>
+  <!-- macOS icon grid: 824pt tile centred on a 1024pt canvas. -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <g transform="translate(188.25 188.25) scale(2.5)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 92V68a36 36 0 0 0-36-36H68a36 36 0 0 0-36 36v76a36 36 0 0 0 36 36h24" stroke="#F4F6FF" stroke-width="26"/>
+    <path d="M180 132v20M180 208v20M132 180h20M208 180h20" stroke="#FF6B3D" stroke-width="24"/>
   </g>
 </svg>
